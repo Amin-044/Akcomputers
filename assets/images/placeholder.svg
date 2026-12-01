@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#17253f"/>
+  <rect x="70" y="70" width="260" height="160" rx="14" fill="none" stroke="#3b82f6" stroke-width="4"/>
+  <rect x="110" y="110" width="180" height="80" rx="8" fill="#121d33" stroke="#22d3ee" stroke-width="2"/>
+  <text x="200" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#9aa9c7">PC part image</text>
+</svg>

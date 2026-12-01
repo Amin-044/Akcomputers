@@ -1,0 +1,6 @@
+# Uploaded images only: no PHP execution, no directory listing.
+Options -Indexes
+
+<FilesMatch "\.(php|phtml|phar|cgi|pl|py|sh)$">
+  Require all denied
+</FilesMatch>

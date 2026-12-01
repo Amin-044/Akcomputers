@@ -1,0 +1,13 @@
+﻿/uploads/*
+!/uploads/.gitkeep
+!/uploads/.htaccess
+/app/config.php
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
