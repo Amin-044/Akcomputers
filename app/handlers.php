@@ -117,7 +117,11 @@ if (is_post()) {
         session_regenerate_id(true);
         $_SESSION['user_id'] = (int)$row['id'];
         unset($_SESSION['login_fails'], $_SESSION['login_lock_until']);
-        redirect(safe_target(input('redirect', 'home')));
+        $targetRedirect = input('redirect', '');
+        if ($targetRedirect === '' && $row['role'] === 'admin') {
+          redirect(url('admin'));
+        }
+        redirect(safe_target($targetRedirect));
       }
       login_fail();
       set_flash('Invalid email or password.', 'error');

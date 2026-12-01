@@ -8,8 +8,7 @@ session_set_cookie_params([
 ]);
 session_start();
 
-/* Local defaults work on WAMP/XAMPP. On shared hosting, copy
-   app/config.example.php to app/config.php and fill in your details. */
+
 $configFile = __DIR__ . '/config.php';
 if (is_file($configFile)) require $configFile;
 

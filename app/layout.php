@@ -62,7 +62,7 @@ function render(string $title, string $content, bool $admin = false): void {
           <a class="<?= $page === 'admin' ? 'active' : '' ?>" href="<?= url('admin') ?>">Admin</a>
         <?php endif; ?>
         <?php if ($u): ?>
-          <a class="<?= $page === 'profile' ? 'active' : '' ?>" href="<?= url('profile') ?>"><?= e($u['name']) ?></a>
+          <a class="<?= $page === 'profile' ? 'active' : '' ?>" href="<?= url('profile') ?>">Profile</a>
           <a href="<?= url('logout') ?>">Logout</a>
         <?php else: ?>
           <a class="btn" href="<?= url('login') ?>">Login</a>
